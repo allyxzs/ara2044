@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Send Email",
+      "risk": 42,
+      "reversibility": 35,
+      "audit_trail": 90,
+      "confidence": 88
+    },
+    {
+      "name": "Publish Release",
+      "risk": 58,
+      "reversibility": 48,
+      "audit_trail": 94,
+      "confidence": 81
+    },
+    {
+      "name": "Refund Payment",
+      "risk": 71,
+      "reversibility": 62,
+      "audit_trail": 97,
+      "confidence": 76
+    }
+  ]
+}
